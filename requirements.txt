@@ -1,0 +1,15 @@
+langchain_community
+langchain_google_genai
+python-dotenv
+langchain_core
+pydantic
+langchain_huggingface
+sentence-transformers
+scikit-learn
+faiss-cpu
+pypdf
+bs4
+langchain-chroma
+wikipedia
+youtube_transcript_api 
+langgraph
